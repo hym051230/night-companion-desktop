@@ -1,8 +1,8 @@
-# Night Companion for Windows · v1.2.1
+# Night Companion for Windows · v1.2.2
 
 [简体中文](README.md) · [Download for Windows x64](https://github.com/hym051230/night-companion-desktop/releases/latest/download/NightCompanion-win-x64.exe) · [Release notes](https://github.com/hym051230/night-companion-desktop/releases) · [Sample character](sample/character.json)
 
-Night Companion lives on your desktop. It can tell you when and where your next class meets, remind you to stretch and step aside when you start a game. The public edition starts with a moon icon. Each of the four characters has its own dialogue, bond and preferences. You can add your own portraits and lines.
+Night Companion lives on your desktop. It can tell you when and where your next class meets, remind you to stretch and step aside when you start a game. The app starts with Kurisu. Click the heart to switch between Kurisu, Nazuna, Ichigo and Vesna. All four portraits work offline, and each character has its own dialogue, bond and preferences.
 
 **Switch to English** by right-clicking the companion and choosing **EN** at the top of Settings. Confirm the restart. You can switch back with **中文**, or use **Language / 语言** in the tray menu.
 
@@ -49,7 +49,7 @@ Open **Settings → Alerts → Class reminders**. Choose one source. You can pre
 
 ## Customize your companion
 
-Open **Settings → Look → Character packs**. Select a slot, then use **Import PNG** for a transparent portrait, **Import JSON** for a profile, or both. Preview the character, try a few lines and choose **Apply and switch**. That slot keeps its bond, journal and reminder preferences. **Reset to defaults** clears the customizations.
+Open **Settings → Look → Character packs**. Select a slot, then use **Import PNG** for a transparent portrait, **Import JSON** for a profile, or both. Preview the character, try a few lines and choose **Apply and switch**. That slot keeps its bond, journal and reminder preferences. Your imported portraits and dialogue take priority and survive updates. To restore a character, choose **Reset to defaults**, check the preview and select **Apply and switch**.
 
 The [character guide](sample/README.md#english) covers the format and size limits. Choose images you have permission to use. In **Bonds**, set check-ins, song reactions and break reminders for each character. Each day, the first visit and up to three interactions earn one bond point each.
 
@@ -64,9 +64,11 @@ The [character guide](sample/README.md#english) covers the format and size limit
 
 ## Updates
 
-**From v1.1 or v1.2.0**, choose **检查更新** in the tray, then **一键更新** to update in place. After the restart, choose **EN** at the top of Settings to use English. For future updates, choose **Check for updates** in the tray or **Update** at the bottom of Settings.
+**From v1.1 through v1.2.1**, choose **Check for updates** (检查更新) in the tray, then **Update** (一键更新). The app restarts in place and keeps your character selection and imported files.
 
-Night Companion checks for stable releases at startup by default. You decide when to install. The app verifies the file size, version and GitHub SHA-256 digest, replaces the executable and restarts. If startup fails, it attempts to restore the previous file.
+**From v1.2.2**, the public edition checks for stable releases at startup by default. To automate installation, enable both **Check for updates at startup** and **Download and install updates automatically** in the tray. The app downloads the release, verifies its size, version and GitHub SHA-256 digest, replaces the executable and restarts. It waits while you play a game or use Settings. Close the progress window to cancel before installation. If startup fails, the app attempts to restore the previous file.
+
+Manual checks still ask for confirmation. Windows may also ask you to confirm that you want to run the new version.
 
 **To update manually**, download the [latest Windows x64 executable](https://github.com/hym051230/night-companion-desktop/releases/latest/download/NightCompanion-win-x64.exe). Exit the app from the tray. Replace the old public executable, keeping its original folder and filename so your shortcuts still work. Launch it as usual. Settings, characters and calendars live in a separate data folder.
 
