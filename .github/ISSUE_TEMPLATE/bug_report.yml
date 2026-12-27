@@ -1,0 +1,56 @@
+name: 报告问题 · Bug report
+description: 反馈崩溃、提醒异常、更新失败等问题。Report crashes, missed reminders or other errors.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        可以用中文或英文填写。提交前请先[搜索已有问题](https://github.com/hym051230/night-companion-desktop/issues?q=is%3Aissue)。
+        **这里的内容是公开的。** 请用虚构的课程和文件名。请勿贴出日历网址、真实课表、账号、完整路径或未打码的截图。
+
+        Write in English or Chinese. [Check existing issues](https://github.com/hym051230/night-companion-desktop/issues?q=is%3Aissue) first.
+        **Reports are public.** Use example classes and filenames. Omit calendar links, real schedules, account details, full paths and unredacted screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: 伴侣版本 · App version
+      description: 在偏好设置左下角查看。Look in the lower-left corner of Settings.
+      placeholder: "v1.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本 · Windows version
+      placeholder: "Windows 11 24H2"
+  - type: dropdown
+    id: area
+    attributes:
+      label: 相关功能 · Affected feature
+      options:
+        - 启动或更新 · Launch or update
+        - 位置、显示或快捷键 · Position, display or shortcuts
+        - 课程与日历 · Classes and calendar
+        - 角色与互动 · Characters and dialogue
+        - 游戏或时长统计 · Games or activity tracking
+        - 联动 · Integrations
+        - 性能与内存 · Performance and memory
+        - 其他 · Other
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 问题表现 · What happened?
+      description: 请描述实际结果和预期结果。Describe what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 · Steps to reproduce
+      description: 如果问题偶尔发生，可说明频率和当时在做什么。For intermittent problems, tell us how often they occur and what you were doing.
+      placeholder: |
+        1. 打开「提醒」页。Open the Reminders tab.
+        2. 开启「自动收起状态栏」。Enable dashboard auto-hide.
+        3. 移开鼠标。Move the pointer away.

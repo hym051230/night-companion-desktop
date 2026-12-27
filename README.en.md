@@ -41,8 +41,18 @@ The [character guide](sample/README.md#english) covers the format and size limit
 - The app stores settings, artwork copies, activity totals and character journals in `%LOCALAPPDATA%\NightCompanionDesktop`. A secret iCal link grants read access to its calendar. Keep it private. The app retrieves the calendar over HTTPS and filters it locally. Windows user data protection covers the link and the cached class fields.
 - A new installation has no connected calendars or bundled schedules. Networking consists of optional Google Calendar sync and GitHub update checks. To turn off automatic checks, uncheck **启动时检查更新** in the tray menu.
 
+## Help and feedback
+
+Starting with v1.1, right-click the tray moon and open **GitHub 项目与反馈**. Choose **项目主页** (project home), [报告问题 (report a bug)](https://github.com/hym051230/night-companion-desktop/issues/new?template=bug_report.yml) or [功能建议 (request a feature)](https://github.com/hym051230/night-companion-desktop/issues/new?template=feature_request.yml). Browse [Issues](https://github.com/hym051230/night-companion-desktop/issues) to join a discussion or track progress.
+
+Posts are public. Omit secret calendar links, real schedules and personal details. Use feature requests for changes to the app. This repository accepts pull requests for the guides and sample configurations.
+
 ## Updates
 
-On startup the app checks for a newer stable GitHub release in the background. Click **下载新版** to download it. After verifying the size and GitHub's SHA-256 digest, choose **定位文件**. Quit the old version from the tray, replace its executable using the original filename, and reopen it. The app never launches downloaded files for you. You can also choose **检查更新** in settings.
+**From v1.1 onward**, the app checks GitHub for the latest stable release in the background on startup by default. Choose **一键更新** to download it. The app checks the file size, version and GitHub SHA-256 digest, replaces the executable in place, then restarts. Your settings, characters, calendar and shortcuts stay in place. If the new version fails to start, the app attempts to restore the previous executable. To check manually, choose **更新** at the bottom of Settings.
+
+Keep the EXE in a writable local folder. If Windows asks for confirmation, check the source and filename before proceeding.
+
+**One-time upgrade from v1.0.0**. Choose **下载新版**, then **定位文件** in the old app. Exit it from the tray and open the downloaded file. Choose **选择旧版并更新** and select the original public v1.0.0 EXE you normally use. The wizard verifies and replaces that file. You do not need to delete it first.
 
 This repository hosts public downloads and documentation. Get the executable from [Releases](https://github.com/hym051230/night-companion-desktop/releases). GitHub's auto-generated source archives contain the documentation and examples in this repository. See [third-party notices](THIRD-PARTY-NOTICES.txt).

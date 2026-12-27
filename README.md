@@ -41,8 +41,18 @@ Night Companion 是一款常驻 Windows 桌面的中文小助手。它会在上�
 - 本机配置、角色副本、统计和陪伴记录位于 `%LOCALAPPDATA%\NightCompanionDesktop`。Google 非公开网址可读取该日历的内容，请勿分享。伴侣通过 HTTPS 读取后在本机筛选，只缓存课程需要的字段。网址和课程缓存受当前 Windows 用户的数据保护机制保护。
 - 首次运行没有绑定日历或预装课表。联网功能包括主动绑定的 Google 日历和 GitHub 更新检查。你可以在托盘菜单取消「启动时检查更新」。
 
+## 反馈与建议
+
+从 v1.1 起，右键托盘月亮，打开 **GitHub 项目与反馈**，可选择「项目主页」、[报告问题](https://github.com/hym051230/night-companion-desktop/issues/new?template=bug_report.yml) 或 [功能建议](https://github.com/hym051230/night-companion-desktop/issues/new?template=feature_request.yml)。在 [Issues](https://github.com/hym051230/night-companion-desktop/issues) 搜索已有讨论、补充细节或跟进处理进度。
+
+反馈内容公开可见，请隐去日历非公开网址、真实课表和个人信息。软件改进请提交功能建议。本仓库接受针对使用说明和示例配置的 Pull Request。
+
 ## 升级
 
-启动时会在后台检查 GitHub 稳定版。发现新版后，点一次下载，程序会核对文件大小和 GitHub 提供的 SHA-256。完成后点「定位文件」，从托盘退出旧版，将新文件替换到原位置并保留原文件名，重新打开即可。更新不会自动执行下载的文件。也可以在设置底部手动检查。
+**v1.1 及以后**　联网启动时，程序默认在后台检查 GitHub 上的最新稳定版。看到提示后点「一键更新」。伴侣会核对文件大小、版本和 GitHub 提供的 SHA-256，在原位置替换程序，启动新版后再退出旧版。设置、角色、课表和快捷方式都会保留。若新版无法启动，程序会尝试恢复旧版。也可以在设置底部点「更新」手动检查。
+
+请将程序保存在有写入权限的本地文件夹。如果 Windows 弹出安全确认，请先核实来源和文件名。
+
+**从 v1.0.0 升级一次**　先在旧版中点「下载新版」和「定位文件」，从托盘退出旧版，然后打开刚下载的文件。点「选择旧版并更新」，选中日常使用的 v1.0.0 公开版 EXE。向导会验证原文件并原位升级，无需手动删除。
 
 这里是公开下载与使用说明仓库。请从 [Releases](https://github.com/hym051230/night-companion-desktop/releases) 下载可执行文件。GitHub 自动生成的源码压缩包仅包含本仓库中的使用资料。[第三方组件说明](THIRD-PARTY-NOTICES.txt)。

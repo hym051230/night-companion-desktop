@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 中文使用指南
+    url: https://github.com/hym051230/night-companion-desktop#readme
+    about: 了解课程提醒、角色导入、隐藏快捷键和更新方法。
+  - name: English user guide
+    url: https://github.com/hym051230/night-companion-desktop/blob/main/README.en.md
+    about: Get help with class reminders, character imports, shortcuts and updates.
