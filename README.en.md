@@ -14,6 +14,21 @@ Night Companion lives on your desktop. It can tell you when and where your next 
 
 **Independent visibility** — Under **提醒**, toggle **自动收起状态栏** for the dashboard and **自动收起对话框** for the speech bubble. Hover near the portrait to reveal a hidden dashboard. Speech can fade after 4, 8 or 15 seconds. **外观 → 状态栏放在上方** controls the position separately.
 
+## v1.2 · Worldline observation log
+
+Right-click the tray moon and choose **世界线观测日志**, or open **偏好设置 → 时长 → 世界线观测日志**. In **观测报告**, select a day, week (Monday–Sunday) or calendar month. Click the date to browse earlier reports. The active character adds a note in their own voice. The grade reflects the variety of recorded activities.
+
+![Sample worldline report](docs/observation.png)
+
+Choose **导出报告 PNG** to save a 1080 × 728 card. It includes dates, totals and the character's comment. It leaves out personal names, song and game titles, project names, calendars and letters. Check that you're comfortable sharing the figures before posting.
+
+- **Day boundary** — Under **统计设置**, select an hour from 00:00 to 06:00. For example, with a 04:00 start, activity at 02:00 counts toward the previous day. Changes apply to future observations. The **时长** tab still uses calendar days.
+- **Activity** — Desktop time excludes foreground games and pauses after five idle minutes. Coding counts the portion of active desktop time spent in a recognized code editor. Late nights count distinct local dates with desktop or game activity between 00:00 and 04:00.
+- **Integrations** — The app counts Spotify track changes during playback, local Git commits and new Clip Archive exports while the app and the relevant integration are active. Upgrades carry over existing desktop and game totals. Missing historical details are never estimated.
+- **Storage** — The log keeps daily summaries locally for 400 days. Older activity contributes to lifetime totals. Turn off **记录时长** under **偏好设置 → 时长** to pause activity tracking while keeping your history.
+
+Check **成就** for achievements and **收件箱** for surprise letters that preserve your figures at delivery. Days together count distinct calendar dates across all characters, even when activity tracking is paused. Switching characters on the same day adds no extra days.
+
 ## Set up a term
 
 Right-click the companion and choose **提醒 → 课程提醒** (Reminders → Classes). Choose one source. You can review the result before replacing a schedule.
@@ -37,6 +52,7 @@ The [character guide](sample/README.md#english) covers the format and size limit
 ## Other features and privacy
 
 - **时长** shows desktop activity and foreground game time, with a seven-day chart and an option to stop tracking. The dashboard shows CPU, GPU and RAM usage.
+- Right-click the tray moon and select **低功耗模式** to reduce background sampling. Power saving activates automatically on battery.
 - **联动** controls Spotify now playing, Clip Archive export notifications and GitHub feedback. Git support reads local repository records and never pushes changes. Dialogue runs locally without an AI account or microphone.
 - The app stores settings, artwork copies, activity totals and character journals in `%LOCALAPPDATA%\NightCompanionDesktop`. A secret iCal link grants read access to its calendar. Keep it private. The app retrieves the calendar over HTTPS and filters it locally. Windows user data protection covers the link and the cached class fields.
 - A new installation has no connected calendars or bundled schedules. Networking consists of optional Google Calendar sync and GitHub update checks. To turn off automatic checks, uncheck **启动时检查更新** in the tray menu.
@@ -49,7 +65,7 @@ Posts are public. Omit secret calendar links, real schedules and personal detail
 
 ## Updates
 
-**From v1.1 onward**, the app checks GitHub for the latest stable release in the background on startup by default. Choose **一键更新** to download it. The app checks the file size, version and GitHub SHA-256 digest, replaces the executable in place, then restarts. Your settings, characters, calendar and shortcuts stay in place. If the new version fails to start, the app attempts to restore the previous executable. To check manually, choose **更新** at the bottom of Settings.
+**Upgrading from v1.1 to v1.2**. By default, the app checks GitHub for the latest stable release on startup. Choose **一键更新** to download and install it. To check manually, choose **更新** at the bottom of Settings. The app checks the file size, version and GitHub SHA-256 digest, replaces the executable in place, then restarts. Your settings, characters, calendar and shortcuts stay in place. If the new version fails to start, the app attempts to restore the previous executable.
 
 Keep the EXE in a writable local folder. If Windows asks for confirmation, check the source and filename before proceeding.
 
