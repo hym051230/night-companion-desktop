@@ -1,0 +1,16 @@
+*.exe
+*.pdb
+*.zip
+*.pdf
+*.ics
+*.dat
+*.lnk
+settings.json
+usage.json
+journal*.json
+private/
+artifacts/
+bin/
+obj/
+.vs/
+/characters/
