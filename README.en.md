@@ -1,4 +1,4 @@
-# Night Companion for Windows · v1.3.0
+# Night Companion for Windows · v1.4.0
 
 [简体中文](README.md) · [Download for Windows x64](https://github.com/hym051230/night-companion-desktop/releases/latest/download/NightCompanion-win-x64.exe) · [Release notes](https://github.com/hym051230/night-companion-desktop/releases) · [Sample character](sample/character.json)
 
@@ -18,6 +18,26 @@ New installations use Simplified Chinese on Chinese-language Windows and English
 
 The status bar and speech bubble stay visible by default. Under **Alerts**, set **Auto-hide status bar** and **Auto-hide speech bubble** independently. Hover near the portrait to reveal the bar. Speech bubbles can fade after 4, 8 or 15 seconds. Use **Look → Show status bar above character** to move the bar.
 
+## Reading Steiner and D-Mail in v1.4
+
+Right-click the tray moon and choose **Worldline archive · D-Mail**, or select **History ↗** at the top of the **Worldline Log**.
+
+**Reading Steiner.** Click the clock on the status bar three times in two seconds to record a shift. The archive keeps your last 500 shifts plus earlier milestone readings. Filter the timeline by **Shifts**, **Milestones** or **Letters** to revisit first meetings, achievements and focus milestones. Click an orange reading to replay it on the tubes, then select **Show latest reading** to return. Replays leave your shift count unchanged.
+
+Looking for a hidden milestone? Come back another day and watch for a familiar number.
+
+![Sample timeline and worldline replay](docs/worldlines-en.png)
+
+**Write to your future self.** Choose **D-Mail → Write**, type your message, pick a delivery condition and select **Seal letter**. The mailbox holds 100 letters, each limited to 2,000 characters.
+
+- **Date & time** lets you pick a local date and time. For a shortcut, choose **In 100 days** or **New Year** (midnight on January 1). If the app is closed when a letter is due, it arrives at the next launch.
+- **Goal** accepts 1–9,999 focus minutes, focus sessions or Git commits. Try **Sessions** with a goal of 5 to open your letter after five more saved sessions. Only sessions completed and local commits observed after sealing count. For Git goals, keep **Track time** and the **GitHub** integration on.
+- **Sealed** shows progress and lets you cancel delivery. The tray menu shows the unread count. Your companion announces arrivals without revealing the contents. Click **Open** to read a letter. Canceling or deleting a letter is permanent.
+
+![D-Mail example](docs/dmail-en.png)
+
+**Letters to yourself stay on this PC.** Windows encrypts the mailbox (`dmail.dat`) for your current account. D-Mail works offline. Clearing or restoring records leaves your mailbox intact. Delete individual letters in D-Mail.
+
 ## Study With Me in v1.3
 
 Right-click the tray moon and choose **Study With Me**, or go to **Settings → Time**. Pick 15, 25 or 50 minutes, enter 1–180 minutes, or use the stopwatch. Add up to five tasks for today. Choose **Focus** beside a task to use it as your goal, then check it off when you finish.
@@ -34,7 +54,7 @@ Open **About and data** from the tray moon to repair your desktop shortcut, revi
 
 Daily local backups are on by default. The app keeps seven daily copies and three safety copies made before restoring or clearing records. Restoring replaces current records and restarts the app. Deleting local backups requires separate confirmation.
 
-**Keep unencrypted ZIPs private.** They include appearance and care settings, bonds, letters, activity, focus and tasks, which can contain personal text. Calendars, credentials, integration paths and character artwork stay out of the ZIP. Restore only trusted archives from the same edition.
+**Keep unencrypted ZIPs private.** They include appearance and care settings, bonds, companion letters, worldline history, activity, focus and tasks, which can contain personal text. For D-Mail, history records only delivery times and counts. ZIPs exclude the mailbox, calendars, credentials, integration paths and character artwork. You cannot use a ZIP to move or recover your D-Mail letters. Restore only trusted archives from the same edition.
 
 ## Worldline Log
 
