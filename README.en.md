@@ -1,4 +1,4 @@
-# Night Companion for Windows · v1.2.2
+# Night Companion for Windows · v1.3.0
 
 [简体中文](README.md) · [Download for Windows x64](https://github.com/hym051230/night-companion-desktop/releases/latest/download/NightCompanion-win-x64.exe) · [Release notes](https://github.com/hym051230/night-companion-desktop/releases) · [Sample character](sample/character.json)
 
@@ -17,6 +17,24 @@ Night Companion lives on your desktop. It can tell you when and where your next 
 New installations use Simplified Chinese on Chinese-language Windows and English elsewhere. Existing installations keep Chinese until you switch. The app remembers your choice. The interface, built-in dialogue, reminders, reports and new letters follow that choice. Your own character text, calendar entries and letters already in your Inbox keep their original wording.
 
 The status bar and speech bubble stay visible by default. Under **Alerts**, set **Auto-hide status bar** and **Auto-hide speech bubble** independently. Hover near the portrait to reveal the bar. Speech bubbles can fade after 4, 8 or 15 seconds. Use **Look → Show status bar above character** to move the bar.
+
+## Study With Me in v1.3
+
+Right-click the tray moon and choose **Study With Me**, or go to **Settings → Time**. Pick 15, 25 or 50 minutes, enter 1–180 minutes, or use the stopwatch. Add up to five tasks for today. Choose **Focus** beside a task to use it as your goal, then check it off when you finish.
+
+![A running focus timer with sample tasks](docs/focus-en.png)
+
+- The **timer** keeps running when you close the window. Click the timer in the status bar to reopen it. Extend a countdown in five-minute steps up to 240 minutes. **Finish & save** keeps the time you spent. **Discard** removes this session.
+- The **timer pauses** when you lock your PC, put it to sleep or hide the whole companion. You can turn off automatic pauses during games. Resume manually after a restart or a manual pause. While you focus, casual comments and automatic updates wait. Class and bedtime reminders stay available.
+- Finish at least ten minutes of focus to earn **one bond point** with your current companion, up to two points per day across all four. The Worldline Log shows time, sessions and task counts separately from desktop activity. Focus uses local calendar days and splits time at midnight. Exported report cards omit tasks and goals.
+
+## Backups and recovery
+
+Open **About and data** from the tray moon to repair your desktop shortcut, review updates or verify and restore the previous app when available. Rolling back turns off startup checks. Enable them again from the tray when ready.
+
+Daily local backups are on by default. The app keeps seven daily copies and three safety copies made before restoring or clearing records. Restoring replaces current records and restarts the app. Deleting local backups requires separate confirmation.
+
+**Keep unencrypted ZIPs private.** They include appearance and care settings, bonds, letters, activity, focus and tasks, which can contain personal text. Calendars, credentials, integration paths and character artwork stay out of the ZIP. Restore only trusted archives from the same edition.
 
 ## Worldline Log
 
