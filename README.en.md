@@ -1,4 +1,4 @@
-# Night Companion for Windows · v1.4.0
+# Night Companion for Windows · v1.5.0
 
 [简体中文](README.md) · [Download for Windows x64](https://github.com/hym051230/night-companion-desktop/releases/latest/download/NightCompanion-win-x64.exe) · [Release notes](https://github.com/hym051230/night-companion-desktop/releases) · [Sample character](sample/character.json)
 
@@ -17,6 +17,18 @@ Night Companion lives on your desktop. It can tell you when and where your next 
 New installations use Simplified Chinese on Chinese-language Windows and English elsewhere. Existing installations keep Chinese until you switch. The app remembers your choice. The interface, built-in dialogue, reminders, reports and new letters follow that choice. Your own character text, calendar entries and letters already in your Inbox keep their original wording.
 
 The status bar and speech bubble stay visible by default. Under **Alerts**, set **Auto-hide status bar** and **Auto-hide speech bubble** independently. Hover near the portrait to reveal the bar. Speech bubbles can fade after 4, 8 or 15 seconds. Use **Look → Show status bar above character** to move the bar.
+
+## Mood & dates in v1.5
+
+**Click the face in the speech bubble** to ask how your companion feels. Hover to see why. A running focus timer takes priority, followed by a game in the foreground, music playback, late hours (11 pm to 5 am) and taps that earned bond points today. Otherwise, your companion feels calm.
+
+Right-click the tray moon and choose **Mood & dates**, or click the heart and open **Bonds → Mood & dates**. Select **One more** for another reply, or check your next milestone and anniversary countdown.
+
+![A companion’s current mood and upcoming dates](docs/mood-en.png)
+
+- **Birthdays and anniversaries.** Under **My birthday**, you can enter a month and day for all four characters. Each companion remembers the day you first met. Anniversaries and birthdays on February 29 move to February 28 in non-leap years. Your companion waits for a quiet moment that day to greet you. Turn off **Check-ins** for that character to silence automatic greetings.
+- **Privacy.** Windows encrypts your birthday setting and greeting history locally for your account. ZIP backups and character packs exclude both. When you remove your birthday, the app keeps past greeting records to prevent repeats.
+- **Character packs.** Under **Look → Character packs**, preview **Daily**, **Moods** and **Dates**. Existing profiles still work. The [sample JSON](sample/character.json) adds optional `moods`, `birthdayWish` and `anniversaryWish` fields. **Export profile** saves just the custom JSON in the preview.
 
 ## Reading Steiner and D-Mail in v1.4
 

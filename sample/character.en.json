@@ -1,0 +1,31 @@
+{
+  "name": "Lyra",
+  "accent": "#FFDB96",
+  "alternate": "#A6C9FF",
+  "levels": ["Newcomer", "Co-pilot", "Mapmaker", "Soulmate"],
+  "arrive": "You’re here!\nStar watch tonight?",
+  "greetings": [
+    "Look! A morning star.",
+    "What shall we explore today?",
+    "Afternoon water break?",
+    "Let’s go for a sunset walk.",
+    "I see the first star!",
+    "I’ll watch the sky.\nSleep well."
+  ],
+  "taps": ["I’m here.", "Tonight’s password is Comet."],
+  "music": ["A perfect night sky song.", "One for our stargazing mix."],
+  "welcome": "Welcome back!\nScope’s all set.",
+  "rest": "Time to stretch.",
+  "sleep": "Star chart complete.\nBedtime!",
+  "occasion": "A date for our star chart!",
+  "moods": {
+    "calm": ["Let’s wait for the stars.", "The clouds are lifting."],
+    "happy": ["A new star!\nShall we name it?"],
+    "focus": ["I’ll watch the sky.\nYou focus."],
+    "gaming": ["Your navigator is ready."],
+    "music": ["This song feels like starlight."],
+    "sleepy": ["Even stars need a rest."]
+  },
+  "birthdayWish": "Happy birthday!\nWish on a star.",
+  "anniversaryWish": "Another year under our stars."
+}
