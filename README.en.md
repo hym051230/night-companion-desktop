@@ -131,3 +131,7 @@ Right-click the tray moon and open **GitHub and feedback**. Choose **Project hom
 Posts are public. Leave out secret calendar links, real schedules and personal details. This repository accepts pull requests for the guides and sample configurations.
 
 Get the executable from [Releases](https://github.com/hym051230/night-companion-desktop/releases). GitHub’s auto-generated source archives contain the documentation and examples in this repository. See [third-party notices](THIRD-PARTY-NOTICES.txt).
+
+## Contributors
+
+[hym051230](https://github.com/hym051230) designs and maintains Night Companion. [ChatGPT](https://chatgpt.com/) ([Codex](https://github.com/codex)) helped write the code, tests, and documentation in English and Chinese.

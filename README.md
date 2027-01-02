@@ -124,3 +124,7 @@ Night Companion 是一款常驻 Windows 桌面的中英文小助手。它会在�
 **从 v1.0.0 升级一次**　先在旧版中点「下载新版」和「定位文件」，从托盘退出旧版，然后打开刚下载的文件。点「选择旧版并更新」，选中日常使用的 v1.0.0 公开版 EXE。向导会验证原文件并原位升级，无需手动删除。
 
 这里是公开下载与使用说明仓库。请从 [Releases](https://github.com/hym051230/night-companion-desktop/releases) 下载可执行文件。GitHub 自动生成的源码压缩包仅包含本仓库中的使用资料。[第三方组件说明](THIRD-PARTY-NOTICES.txt)。
+
+## 贡献者
+
+[hym051230](https://github.com/hym051230) 负责 Night Companion 的设计与维护。[ChatGPT](https://chatgpt.com/)（[Codex](https://github.com/codex)）协助编写代码、测试和中英文文档。
